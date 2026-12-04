@@ -25,20 +25,6 @@
 
 ---
 
-### Timing tower — right now
-
-| POS | | | GAP |
-| --- | --- | --- | --- |
-| **P1** | **Marco Antonio Bautista** | **BAU · NJIT ECE '26** | — |
-| | Location | New Brunswick, NJ — open to central NJ, NYC, and remote | |
-| | Degree | B.S. Electrical & Computer Engineering, NJIT, May 2026 | |
-| | Core | Embedded systems · C/C++ · Python · ESP32 · PCB design · data acquisition | |
-| | Goal | Formula 1 — motorsport engineering, telemetry, and race systems | |
-| | Status | **Open to work** — first full-time engineering role | |
-| | Contact | [mabautista358@gmail.com](mailto:mabautista358@gmail.com) · [linkedin.com/in/txniiii](https://www.linkedin.com/in/txniiii) | |
-
----
-
 <a id="career-telemetry"></a>
 ## Career telemetry
 
