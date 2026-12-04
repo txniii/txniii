@@ -1,164 +1,65 @@
-<p align="center"><img src="f1-hero.png" alt="Marco Antonio Bautista, Electrical and Computer Engineer building toward Formula 1" width="100%"></p>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Marco Antonio Bautista</h1>
 
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="mailto:mabautista358@gmail.com"><img src="https://img.shields.io/badge/Status-Open%20to%20Work-00C853?style=flat-square" alt="Open to work"></a>
-  <img src="https://img.shields.io/badge/B.S.%20ECE-NJIT%20%2726-0d1117?style=flat-square" alt="B.S. ECE, NJIT 2026">
-  <img src="https://img.shields.io/badge/Location-New%20Brunswick%2C%20NJ-0d1117?style=flat-square" alt="New Brunswick, New Jersey">
-  <img src="https://img.shields.io/badge/Focus-Embedded%20%2F%20Motorsport-FF1801?style=flat-square" alt="Embedded and motorsport engineering">
-  <img src="https://img.shields.io/badge/Repos-21-0d1117?style=flat-square" alt="21 public repositories">
+  <img src="https://www.gitskins.com/api/section/stats?username=txniii&theme=github-dark&mode=dark" alt="txniii's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=txniii&theme=nightowl&hide_border=true&cache_seconds=86400" alt="txniii's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <a href="#projects">01&nbsp;Projects</a> &nbsp;·&nbsp;
-  <a href="#career-telemetry">02&nbsp;Telemetry</a> &nbsp;·&nbsp;
-  <a href="#garage">03&nbsp;Garage</a> &nbsp;·&nbsp;
-  <a href="#experience">04&nbsp;Experience</a> &nbsp;·&nbsp;
-  <a href="#why-formula-1">05&nbsp;Why&nbsp;F1</a> &nbsp;·&nbsp;
-  <a href="#contact">06&nbsp;Contact</a>
+  <img src="https://www.gitskins.com/api/section/stack?username=txniii&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-
-> I'm Marco Antonio Bautista — an Electrical and Computer Engineer from New Brunswick, NJ, NJIT B.S. ECE, May 2026. I build the tools I wish I had on the pit wall: telemetry, timing, and data systems that turn raw sensor and session data into a decision.
->
-> The through-line is simple. Hardware that has to work in the real world — ESP32, sensors, motors, PCBs — and software that makes what it measures readable in seconds. That is what I want to do in Formula 1.
-
-**How to read this profile:** tap a project card and it opens the repo — or jumps to its briefing below. Every briefing expands. The garage is the full stack, with how often I actually reach for each tool.
-
----
-
-<a id="career-telemetry"></a>
-## Career telemetry
-
-<p align="center"><img src="f1-journey.png" alt="Career telemetry: high school, NJIT, B.S. ECE, Formula 1" width="100%"></p>
-
-| Sector | Lap | What happened |
-| --- | --- | --- |
-| **S1** | High School — New Brunswick HS | Diploma. Started watching racing at 4, with *Cars* — it never left. |
-| **S2** | NJIT — Electrical & Computer Engineering | B.S. ECE. Embedded systems, digital logic, CAD, programming. Peer Mentor, SHPE Community Outreach Director. Prototyping class: hand and power tools, wood cutting, 3D printing, laser cutting, soldering, foil press, wiring, Arduino, ESP32, CAD. |
-| **S3** | May 2026 — Graduated | B.S. ECE, NJIT. Smart-Auger and F1 Planner shipped. First full-time job hunt begins. |
-| **S/F** | Formula 1 | The destination. Not a poster on the wall — the engineering target every project here is pointed at. |
-
----
-
-<a id="projects"></a>
-## Projects — tap a card to open it
-
-### Row 1 — the F1 systems
-
 <p align="center">
-<a href="#telemetry-logger"><img src="f1-card-1.png" alt="P1 Telemetry Logger" width="32%"></a>
-<a href="#smart-auger-feeder"><img src="f1-card-2.png" alt="P2 Smart-Auger Feeder" width="32%"></a>
-<a href="https://github.com/txniii/f1-planner"><img src="f1-card-3.png" alt="P3 F1 Planner" width="32%"></a>
+  <img src="https://www.gitskins.com/api/section/stats?username=txniii&theme=github-dark&mode=dark" alt="Marco Antonio Bautista's GitHub Trophies" />
 </p>
-
-### Row 2 — the pit wall, built out
-
 <p align="center">
-<a href="https://github.com/txniii/Race-Engineer-Dashboard"><img src="f1-card-4.png" alt="P4 Race Engineer Dashboard" width="32%"></a>
-<a href="https://github.com/txniii/openpit"><img src="f1-card-5.png" alt="P5 Open Pit Wall" width="32%"></a>
-<a href="https://github.com/txniii/Personal-Portfolio-Website"><img src="f1-card-6.png" alt="P6 Personal Portfolio" width="32%"></a>
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" alt="txniii's Activity Graph" />
 </p>
 
-> Tyre key, like the real thing: **S** = soft, fastest over one lap. **M** = medium, the balanced stint. **H** = hard, built to last. The letter on each card is the compound I would put that project on.
 
----
 
-<a id="garage"></a>
-## Open the garage — the stack
 
-<p align="center"><img src="f1-garage.png" alt="Technical skills: power unit rev lights and setup sheet" width="100%"></p>
+## 🛠️ Languages & Tools
 
-In the image, the rev lights are how often I reach for a tool — not a self-rated score. The tables below are the same stack, in text, so it is searchable.
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-### Power unit — core
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-| Tool | Where I use it |
-| --- | --- |
-| **C / C++** | ESP32 firmware, Smart-Auger motor and sensor control, telemetry logger |
-| **Python** | Data, FastF1, Streamlit dashboards, Open Pit Wall, automation |
-| **MATLAB** | Smart-Auger tuning and analysis, signal processing |
-| **Embedded systems** | ESP32, Arduino, sensors, instrumentation, PCB design, soldering |
-| **Data acquisition** | Sensor reading, logging 500+ feeding events, lap and session data |
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-### Setup sheet — CAD, simulation, software, electrical
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-| Group | Tools |
-| --- | --- |
-| **CAD & sim** | Fusion 360 · SolidWorks · CATIA · AutoCAD · ANSYS · NUMECA · Simulink |
-| **Software** | JavaScript · SQL · PHP · HTML / CSS · Linux · Git / GitHub · Docker · Render |
-| **Electrical** | Instrumentation · Industrial controls · Signal processing · Circuit design · 3D printing · Power systems |
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-### Hands-on — from the NJIT prototyping class
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-Hand and power tools, wood cutting, 3D printing, laser cutting, soldering, foil press, wiring, Arduino, ESP32, CAD. Real bench work, not just coursework on paper.
 
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<a id="experience"></a>
-## Experience — the race so far
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
+</picture>
 
-| Role | Org | Dates | What I did |
-| --- | --- | --- | --- |
-| **Peer Mentor** | NJIT | Aug 2025–May 2026 | 45+ students in embedded systems, digital logic, CAD, and programming. Course completion +60%, exam performance +25%. |
 
-### Leadership
 
-**Community Outreach Director — NJIT SHPE, May 2025–May 2026**
-- Membership **+90%, to 180+**
-- **10+ outreach programs reaching 1,000+ people**
-- Mentorship network: **120+ sessions**, mentee internship placement **+35%**
+<div align="center">
+  <!---->
+</div>
 
-### Certifications
-
-AT&T Technology Academy · IBM Accelerating Deep Learning with GPUs · Cisco Computer Hardware Basics · Cisco Networking Essentials · IBM Prompt Engineering for Everyone · Google Data Analytics (in progress)
-
----
-
-## GitHub, live
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=txniii&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ff1801&icon_color=ff1801&text_color=ffffff" alt="Marco's GitHub stats" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=txniii&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ff1801&text_color=ffffff" alt="Most used languages" width="49%">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=txniii&theme=dark&hide_border=true&background=0d1117&ring=ff1801&fire=ff1801&currStreakLabel=ffffff" alt="GitHub contribution streak" width="100%">
-</p>
-
----
-
-## Next lap — what I'm building now
-
-- **FastF1 Telemetry Dashboard** — the fastest win for the resume this week: real session telemetry, sector analysis, and driver comparison, built on the Open Pit Wall feed.
-- **Telemetry Logger, to a public repo** — firmware, PCB, and post-session analysis, so P1 stops being a card and becomes code you can read.
-- **Open Pit Wall extensions** — tyre strategy overlays and teammate deltas, the same features queued for the Race Engineer Dashboard.
-
-No vapourware here: if it says *in build*, it is in build. If it has a repo, the card opens it.
-
----
-
-<a id="why-formula-1"></a>
-<details>
-<summary><b>Why Formula 1?</b></summary>
-
-<br>
-
-It started when I was 4 years old, watching *Cars*. It grew into a passion for real racing and for the engineering behind every tenth of a second: the aerodynamics, the telemetry, the tyre strategy, the relentless iteration.
-
-Formula 1 is the pinnacle of applied engineering, and there is nowhere else I want to be.
-
-</details>
-
-<p align="center"><img src="f1-radio.png" alt="Team radio: I'm not waiting for permission to pursue this dream." width="100%"></p>
-
----
-
-<a id="contact"></a>
-<p align="center"><a href="mailto:mabautista358@gmail.com"><img src="f1-flag.png" alt="Green flag: seeking opportunities in motorsport engineering. Get in touch." width="100%"></a></p>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/txniiii"><img src="f1-linkedin.png" height="48" alt="LinkedIn"></a>
-<a href="mailto:mabautista358@gmail.com"><img src="f1-email.png" height="48" alt="Email"></a>
-<a href="https://github.com/txniii"><img src="f1-github.png" height="48" alt="GitHub"></a>
-</p>
-
-<p align="center"><i>To finish first, first you must finish. But to make it to the grid, you have to dare to start.</i></p>
+<p align="center"><sub>Marco Antonio Bautista · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
