@@ -235,9 +235,7 @@ Hand and power tools, wood cutting, 3D printing, laser cutting, soldering, foil 
 
 | Role | Org | Dates | What I did |
 | --- | --- | --- | --- |
-| **Technical Project Manager Intern** | JT Kiett & Associates, New York, NY | Jun–Aug 2025 | 20+ podcast episodes, 95% on-time production. Wix SEO, Mailchimp coordination time −30%, 3 sizzle reels. |
 | **Peer Mentor** | NJIT | Aug 2025–May 2026 | 45+ students in embedded systems, digital logic, CAD, and programming. Course completion +60%, exam performance +25%. |
-| **Financial Literacy & Entrepreneurship Associate** | Creative Financial Investments LLC (Remote) | Feb–May 2026 | 15+ student / family groups. Assessment scores ~+25%. |
 
 ### Leadership
 
