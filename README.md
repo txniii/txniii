@@ -19,18 +19,6 @@
   <img src="https://komarev.com/ghpvc/?username=txniii&label=Profile%20Views&color=FF1801&style=flat" alt="Profile Views" />
 </p>
 
-
-## 📌 About Me — From the Pit Wall
-
-- 💡 **I'm an Electrical & Computer Engineer.**
-- 🔧 **I build with hardware *and* software.**
-- 📊 **I love turning raw data into a decision.**
-- 
-> *“In motorsports, you win by milliseconds. In engineering, you win by the same thing — attention to detail, fast iteration, and never settling for ‘good enough.’”*
-
-### 🎙️ Pit Radio — What People Say I Do Best
-> **“Quick to learn, willing to work hard, and obsessed with getting the details right.”**
-
 ---
 
 ## 📊 GitHub Stats & Trophies — The Championship Standings
