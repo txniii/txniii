@@ -9,13 +9,6 @@ Commit. Your profile at github.com/txniii will update instantly.
   Tagline: Lights out and away we go.
 -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF1801&center=true&vCenter=true&width=600&lines=Electrical+%26+Computer+Engineer+%F0%9F%8F%8E;Future+F1+Engineer+%7C+Race+Engineer+Mindset;ESP32+%7C+Embedded+%7C+Python+%7C+Telemetry;Building+my+way+to+Formula+1" alt="Typing SVG" />
-</p>
-<!-- 🏎️ LEWIS HAMILTON #44 BANNER — verified live Dec 4, 2026, loads with GitHub referer -->
-<!-- Main: Hamilton #44 Ferrari, Spain GP 2025 — #44 on nose, yellow helmet, red on red, 2560x1617 -->
-<!-- Alt in images/: hamilton-44-ferrari-front.jpg, hamilton-44-mercedes-w14.webp, hamilton-44-mercedes-black.jpg -->
-<!-- To make it fully self-hosted: upload images/ to your txniii repo and change src to ./images/hamilton-44-ferrari-spain.jpg -->
-<img src="https://i0.wp.com/nordschleife1976.com/wp-content/uploads/2025/06/2025052025-05-30T161201Z_2129063594_UP1EL5U1900XL_RTRMADP_3_MOTOR-F1-SPAIN-scaled-1.jpg?fit=2560%2C1617&ssl=1" alt="Lewis Hamilton #44 Ferrari on track at the Spanish GP — F1 Banner" width="100%" />
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1801&height=60&section=header&text=&fontSize=30" width="100%" alt="F1 Red Wave" />
 </p>
