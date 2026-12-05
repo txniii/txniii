@@ -1,8 +1,5 @@
 <h1 align="center">Hi, I'm Marco Antonio Bautista 🧑🏻</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1801&height=60&section=header&text=&fontSize=30" width="100%" alt="F1 Red Wave" />
-</p>
-<p align="center">
   <a href="https://github.com/txniii"><img src="https://img.shields.io/github/followers/txniii?label=Follow&style=social" alt="GitHub Followers" /></a>
   <a href="https://www.linkedin.com/in/txniiii"><img src="https://img.shields.io/badge/LinkedIn-txniiii-0A66C2?style=social&logo=linkedin" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=txniii&label=Profile%20Views&color=FF1801&style=flat" alt="Profile Views" />
