@@ -9,23 +9,8 @@
   Theme: FORMULA 1 — F1 Red #FF1801 / Carbon Black #15151E / White
   Tagline: Lights out and away we go.
 -->
-
-<img src="https://i0.wp.com/nordschleife1976.com/wp-content/uploads/2025/06/2025052025-05-30T161201Z_2129063594_UP1EL5U1900XL_RTRMADP_3_MOTOR-F1-SPAIN-scaled-1.jpg?fit=2560%2C1617&ssl=1" alt="Lewis Hamilton #44 Ferrari on track at the Spanish GP — F1 Banner" width="100%" />
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1801&height=60&section=header&text=&fontSize=30" width="100%" alt="F1 Red Wave" />
-</p>
-
-<p align="center">
-  <b>🏁 LIGHTS OUT AND AWAY WE GO 🏁</b><br/>
-  <i>Electrical & Computer Engineer building race-engineer-grade software — telemetry, timing, strategy & embedded systems — on the road to Formula 1.</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NJIT-ECE%20'26-FF1801?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="NJIT ECE 2026" />
-  <img src="https://img.shields.io/badge/Location-New%20Brunswick%2C%20NJ-15151E?style=for-the-badge&logo=map-pin&logoColor=white" alt="New Brunswick, NJ" />
-  <img src="https://img.shields.io/badge/Goal-Formula%201-FF1801?style=for-the-badge&logo=flag&logoColor=white" alt="Goal: Formula 1" />
-  <img src="https://img.shields.io/badge/Open%20To-Junior%20EE%20%7C%20Embedded%20%7C%20Firmware-15151E?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Work" />
 </p>
 
 <p align="center">
@@ -37,121 +22,14 @@
 
 ## 📌 About Me — From the Pit Wall
 
-- 💡 **I'm an Electrical & Computer Engineer who thinks like a race engineer.** I don't just write code — I build systems that have to work under pressure, in real time, with real hardware.
-- 🏎️ **My dream is Formula 1.** Not just to watch it — to *work* in it. Telemetry, race strategy, embedded systems, data. That's why my GitHub is full of F1 dashboards, timing replays, and planners instead of generic tutorials.
-- 🔧 **I build with hardware *and* software.** ESP32, Arduino, sensors, PCB thinking, soldering, 3D printing, laser cutting, CAD — plus Python, C/C++, MATLAB, and full-stack web.
-- 📊 **I love turning raw data into a decision.** Lap pace, sector deltas, stint summaries, race control messages, weather trends — if it helps a pit wall decide in 2 seconds, I want to build it.
-- 🚀 **Currently:** Hunting for my first full-time role — Junior EE / Embedded / Firmware / Software — local to Central NJ / NYC / Remote first, while building F1 projects every week.
-- 🤝 **Leadership:** SHPE Community Outreach Director — grew membership 90% to 180+ through outreach & mentorship. NJIT Peer Mentor. Technical Project Manager Intern.
-- ⚽ **Off-track:** Soccer, hockey, cooking, travel, and yes — watching every FP1, Quali, and Race.
-
-> *“In F1, you win by milliseconds. In engineering, you win by the same thing — attention to detail, fast iteration, and never settling for ‘good enough.’”*
+- 💡 **I'm an Electrical & Computer Engineer.**
+- 🔧 **I build with hardware *and* software.**
+- 📊 **I love turning raw data into a decision.**
+- 
+> *“In motorsports, you win by milliseconds. In engineering, you win by the same thing — attention to detail, fast iteration, and never settling for ‘good enough.’”*
 
 ### 🎙️ Pit Radio — What People Say I Do Best
 > **“Quick to learn, willing to work hard, and obsessed with getting the details right.”**
-> — That's the version I bring to every team, every sprint, every race weekend.
-
----
-
-## 🏆 The Garage — Featured Builds
-
-*These aren't tutorial clones. They're my race cars — each one built to solve a real F1 fan / engineer problem.*
-
-### 1. 🏎️ Race Engineer Dashboard — `Race-Engineer-Dashboard`
-**The Pit Wall, in your browser.**
-
-> Formula 1 race engineer style dashboard built with Streamlit and the OpenF1 API. Live-command-center feel with session selection, lap pace analysis, weather, race control, driver telemetry, track trace, stint summaries, and team radio.
-
-**What it does:**
-- Grand Prix weekend + session selector
-- Lap pace chart by driver, fastest lap summary & session overview cards
-- Driver drilldown — sector summary, telemetry traces, track map
-- Position / interval history, stint table, race control feed
-- Weather trend panel + auto-refresh for live sessions
-
-**Stack:** `Python` `Streamlit` `OpenF1 API` `Pandas` `Plotly` `Render`
-
-**Why it matters:** This is what a race engineer *actually* looks at. I built it to learn how real F1 data flows — and to prove I can ship a polished analytics product fast.
-
-🔗 **Repo:** [txniii/Race-Engineer-Dashboard](https://github.com/txniii/Race-Engineer-Dashboard)
-
----
-
-### 2. 📡 Open Pit Wall — `openpit`
-**Replay any F1 session like it's live.**
-
-> Python project for replaying previously recorded F1 timing & telemetry as a simulated live WebSocket broadcast. Built for testing dashboards, overlays, and visualizations without needing live telemetry access.
-
-**What it does:**
-- Interactive CLI to pick season → weekend → session
-- FastF1-powered download + cached replay files (JSON, not pickle — safe by design)
-- Local WebSocket broadcaster with channel subscriptions
-- Terminal replay controls: `play` `pause` `ff` `rw` `restart` `speed` `faster` `slower` `status`
-
-**WebSocket Channels:**
-| Channel | What You Get |
-| :--- | :--- |
-| `telemetry.drivers` | Full-field telemetry per frame |
-| `telemetry.drivers.{CODE}` | Single driver — e.g. `VER`, `NOR`, `LEC` |
-| `telemetry.weather` | Weather snapshots |
-| `telemetry.lap` | Current lap + elapsed time |
-| `leaderboard` | Order + gap-to-leader |
-| `race_control` | Race control + track status messages |
-
-**Stack:** `Python 3.11+` `FastF1` `WebSockets` `CLI` `MIT License`
-
-🔗 **Repo:** [txniii/openpit](https://github.com/txniii/openpit)
-
----
-
-### 3. 🗓️ F1 Planner — `f1-planner`
-**Your whole F1 season, planned like a race weekend.**
-
-> Full-stack F1 Planner web app — races, dashboard, auth, and database — deployed with Docker on Render.
-
-**What it does:**
-- Race calendar, dashboard, and planning views
-- Login / register, session handling, MySQL database
-- Dockerized for one-command deploy, `render.yaml` for cloud hosting
-
-**Stack:** `PHP` `MySQL` `Docker` `Render` `HTML/CSS` `JavaScript` — **71 commits, ⭐ 1**
-
-🔗 **Repo:** [txniii/f1-planner](https://github.com/txniii/f1-planner)
-
----
-
-### 4. 🐾 Smart-Auger — IoT Pet Feeder
-**Embedded meets real life.**
-
-> Smart pet feeder built on ESP32 — sensors, motor control, scheduling, and data in Python / C/C++ / MATLAB.
-
-**What it does:**
-- Automated feeding with sensor feedback
-- ESP32 firmware in C/C++, data processing in Python + MATLAB
-- Hardware + software integration — the exact mix F1 embedded roles want
-
-**Stack:** `ESP32` `C/C++` `Python` `MATLAB` `Sensors` `IoT`
-
----
-
-### 5. 🌐 Personal Portfolio Website
-**The paddock pass to everything I build.**
-
-> TypeScript portfolio site — projects, experience, and contact in one clean place.
-
-**Stack:** `TypeScript` `React` `Next.js` `Tailwind CSS`
-
-🔗 **Repo:** [txniii/Personal-Portfolio-Website](https://github.com/txniii/Personal-Portfolio-Website)
-
----
-
-### 🔧 In the Pits — Coming Soon / Next Builds
-- [ ] **FastF1 Telemetry Dashboard v2** — Tyre strategy overlays, teammate delta, yellow flag / safety car alerts
-- [ ] **F1 Strategy Simulator** — Pit window calculator, undercut / overcut modelling
-- [ ] **ESP32 Telemetry Logger** — Real sensor data → live dashboard, like a mini F1 car logger
-- [ ] **Race Control Alert Bot** — Live alerts for flags, rain, and incidents
-
-> Want me to build one of these next? Open an issue or message me — I build in public.
 
 ---
 
@@ -170,22 +48,11 @@
   <img src="https://www.gitskins.com/api/section/stats?username=txniii&theme=github-dark&mode=dark" alt="Marco Antonio Bautista's GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" alt="txniii's Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=txniii&theme=red&hide_border=true&area=true" alt="Activity Graph" width="100%" />
-</p>
-
 ---
 
-## 🛠️ Languages & Tools — The Pit Crew
+## 🛠️ Languages & Tools
 
-*In F1, no one wins alone. My stack is my pit crew — each tool has a job, and they all have to be perfect in under 2 seconds.*
-
-### ⚡ Power Unit — Programming Languages
-> *The engine. What actually makes it go.*
+### ⚡ Programming Languages
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
@@ -198,8 +65,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### 🏎️ Chassis & Aero — Frontend
-> *What the world sees. It has to be fast, clean, and downforce-efficient.*
+### 🏎️ Frontend
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
@@ -211,8 +77,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### 📡 Telemetry & Strategy — Backend
-> *The pit wall. Data in, decision out.*
+### 📡 Backend
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
@@ -221,7 +86,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python / Flask" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### 🗄️ Fuel & Data — Database
+### 🗄️ Database
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
@@ -230,7 +95,7 @@
   <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### 🏭 Garage Infrastructure — DevOps & Cloud
+### 🏭 DevOps & Cloud
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
@@ -240,7 +105,7 @@
   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### 🔧 Tools — Pit Equipment
+### 🔧 Tools
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
@@ -250,12 +115,9 @@
   <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### ⚙️ Hardware Lab — Embedded & Prototyping
-> *Not just software. I build the car too.*
+### ⚙️ Embedded & Prototyping
 
 `ESP32` `Arduino` `Sensors` `PCB Design` `Soldering` `3D Printing` `Laser Cutting` `CAD` `Wood / Hand & Power Tools` `Wiring` `Foil Press`
-
-*From my NJIT prototyping class: hand/power tools, wood cutting, 3D printing, laser cutting, soldering, wiring, Arduino, ESP32, and CAD — real bench work, not just simulations.*
 
 ---
 
