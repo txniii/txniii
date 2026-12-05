@@ -21,7 +21,7 @@
 
 ---
 
-## 📊 GitHub Stats & Trophies — The Championship Standings
+## 📊 Stats
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=txniii&theme=github-dark&mode=dark" alt="txniii's GitHub Stats" width="49%" />
