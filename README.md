@@ -1,18 +1,7 @@
 <h1 align="center">Hi, I'm Marco Antonio Bautista 🧑🏻</h1>
-
-<!-- 
-  HOW TO USE THIS:
-  1. Go to github.com/new -> create a repo named exactly `txniii`
-  2. Make it Public, check "Add a README file"
-  3. Replace that README.md with this entire file
-  4. Commit. Your profile at github.com/txniii will update instantly.
-  Theme: FORMULA 1 — F1 Red #FF1801 / Carbon Black #15151E / White
-  Tagline: Lights out and away we go.
--->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1801&height=60&section=header&text=&fontSize=30" width="100%" alt="F1 Red Wave" />
 </p>
-
 <p align="center">
   <a href="https://github.com/txniii"><img src="https://img.shields.io/github/followers/txniii?label=Follow&style=social" alt="GitHub Followers" /></a>
   <a href="https://www.linkedin.com/in/txniiii"><img src="https://img.shields.io/badge/LinkedIn-txniiii-0A66C2?style=social&logo=linkedin" alt="LinkedIn" /></a>
