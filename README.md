@@ -119,7 +119,6 @@
 
 <p align="center">
   <b>📧 mabautista358@gmail.com</b> &nbsp;|&nbsp; <b>💼 linkedin.com/in/txniiii</b> &nbsp;|&nbsp; <b>💻 github.com/txniii</b><br/>
-  <i>Recruiters, F1 fans, engineers, collaborators — my DMs are open. Let's talk.</i>
 </p>
 
 ---
