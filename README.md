@@ -34,42 +34,6 @@
   <img src="https://komarev.com/ghpvc/?username=txniii&label=Profile%20Views&color=FF1801&style=flat" alt="Profile Views" />
 </p>
 
----
-
-## 🏎️ F1 Inspo — Lewis Hamilton #44
-
-*My number is #44 — like Hamilton. Actual #44 cars, not renders. This is the energy I'm building toward.*
-
-<p align="center">
-  <b>🔴 Hamilton #44 — Ferrari, Front-On</b><br/>
-  <img src="https://www.crash.net/sites/default/files/2025-09/g0p-n9ax0aaf3cm.jpeg?width=1600" alt="Lewis Hamilton #44 Ferrari front view, yellow helmet" width="100%" /><br/>
-  <i>#44 on the nose, yellow helmet in the cockpit. Full attack, nose-first.</i>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>⚫ Hamilton #44 — Mercedes W14</b><br/>
-      <img src="https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000001/fom-website/2023/Mercedes/GettyImages-1469119801.webp" alt="Lewis Hamilton #44 Mercedes W14, black with teal, tyre smoke" width="100%" /><br/>
-      <i>The iconic black Mercedes era. Source: Formula1.com</i>
-    </td>
-    <td width="50%" align="center">
-      <b>🌃 Hamilton #44 — Abu Dhabi, Under Lights</b><br/>
-      <img src="https://images.ctfassets.net/1fvlg6xqnm65/1XdIOfOBPkwMmuxBNUJEUL/6315c9c4e5f064bf2aba3e748777ea02/lewis1.jpg?w=1920&q=75&fm=webp" alt="Mercedes #44 at Yas Marina, Abu Dhabi GP night race" width="100%" /><br/>
-      <i>Yas Marina at dusk. The finale — where championships are decided.</i>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>🏁 The 2022 F1 Show Car — Clean Aero, Pure Engineering</b><br/>
-  <img src="https://media.formula1.com/image/upload/c_fit,w_3200,h_1800/q_auto/v1740000001/content/dam/fom-website/manual/Misc/2021manual/2021BritishManualAdds/2022CarImages/2022CarImageSTUDIO/BRN31128_20210715124642497.webp" alt="Official 2022 Formula 1 show car on track at Silverstone" width="100%" /><br/>
-  <i>Source: Formula1.com — the life-size 2022 car reveal at Silverstone. No livery, just aero.</i>
-</p>
-
-> **Design inspo for this profile:** F1 Red `#FF1801` from Hamilton's Ferrari #44, Carbon Black `#15151E` from his Mercedes #44, and that wide, low, fast banner crop — car fills the frame, track does the rest. Still got love for Leclerc #16 too — that's in `images/` as an alt.
-
----
 
 ## 📌 About Me — From the Pit Wall
 
@@ -234,11 +198,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <b>Core:</b> Python • C • C++ • MATLAB &nbsp;|&nbsp; <b>Strong:</b> JavaScript • TypeScript • PHP • Java<br/>
-  <i>Python is my race pace — FastF1, Streamlit, data. C/C++ is my qualifying lap — ESP32, embedded, hardware.</i>
-</p>
-
 ### 🏎️ Chassis & Aero — Frontend
 > *What the world sees. It has to be fast, clean, and downforce-efficient.*
 
@@ -262,8 +221,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python / Flask" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center"><i>FastF1 • OpenF1 API • WebSockets • REST APIs • Streamlit</i></p>
-
 ### 🗄️ Fuel & Data — Database
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
@@ -282,8 +239,6 @@
   <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
 </p>
-
-<p align="center"><i>Docker • Render • Vercel • Streamlit Cloud • GitHub Actions</i></p>
 
 ### 🔧 Tools — Pit Equipment
 <p align="center">
@@ -319,19 +274,12 @@
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=txniii&theme=github-dark&mode=dark" />
-</picture>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FF1801&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
 
 <p align="center"><b>🏁 CHECKERED FLAG 🏁</b><br/>
-<i>“Lights out and away we go — and I'm not lifting.”</i><br/><br/>
-<sub>Marco Antonio Bautista · NJIT ECE '26 · Road to Formula 1 · Built with ❤️, Python, C++, and a lot of late-night telemetry</sub>
+<i>“Lights out and away we go.”</i><br/><br/>
 </p>
 
 <div align="center">
